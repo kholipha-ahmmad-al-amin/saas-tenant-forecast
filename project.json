@@ -1,0 +1,17 @@
+{
+  "number": 177,
+  "name": "saas-tenant-forecast",
+  "title": "SaaS Tenant Forecast",
+  "niche": "tenant-aware usage reporting",
+  "target_user": "SaaS founders",
+  "primary_skill": "PostgreSQL data modeling",
+  "secondary_skills": "Forecast, validation, documentation, privacy-aware sample data",
+  "stack": "sql",
+  "kind": "sql",
+  "workflow": "fit a reproducible baseline trend to historical records for tenant-aware usage reporting.",
+  "input_data": "time-indexed records",
+  "expected_output": "forecast table and error metrics",
+  "uniqueness": "Domain saas-tenant addresses tenant-aware usage reporting; workflow forecast uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 18,
+  "workflow_index": 7
+}
